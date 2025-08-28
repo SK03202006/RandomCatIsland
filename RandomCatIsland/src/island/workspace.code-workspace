@@ -1,0 +1,12 @@
+{
+	"folders": [],
+	"settings": {
+		"java.project.sourcePaths": [
+			"src/island"
+		],
+		"java.project.referencedLibraries": [
+			"g:\\Cat\\lib\\hamcrest-core-1.3.jar",
+			"g:\\Cat\\lib\\junit-4.13.2.jar"
+		]
+	}
+}
